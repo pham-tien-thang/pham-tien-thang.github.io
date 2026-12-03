@@ -1,7 +1,7 @@
 (() => {
     const animalWarStoreUrls = {
         googlePlay: "https://play.google.com/store/apps/details?id=com.mclabs.animal_war",
-        appStore: null, // Set to https://apps.apple.com/app/id<Apple App ID> when available.
+        appStore: "https://apps.apple.com/us/app/animal-war-world-conquest/id6832911727",
     };
 
     const commonCopy = {
